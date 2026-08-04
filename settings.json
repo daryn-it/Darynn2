@@ -1,7 +1,7 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "IlyasSexBot1",
+    "username": "IlyasSexBot6",
     "password": "",
     "type": "online"
   },
@@ -16,10 +16,11 @@
     "x": 0,
     "y": 100,
     "z": 0
+  },
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "VASH_PASSWORD"
+      "password": "chalol78"
     },
     "anti-afk": {
       "enabled": true,
@@ -39,7 +40,6 @@
     "auto-reconnect": true,
     "auto-reconnect-delay": 2000,
     "max-reconnect-delay": 120000
-  }
   },
   "movement": {
     "enabled": true,
