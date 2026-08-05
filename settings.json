@@ -9,7 +9,7 @@
     "ip": "MySoloHard.aternos.me",
     "port": 60706,
     "version": "1.21.11",
-    "try-creative": false
+    "try-creative": true
   },
   "position": {
     "enabled": true,
