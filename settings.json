@@ -3,7 +3,7 @@
   "bot-account": {
     "username": "IlyasBott",
     "password": "",
-    "type": "offline"
+    "type": "online"
   },
   "server": {
     "ip": "MySoloHard.aternos.me",
